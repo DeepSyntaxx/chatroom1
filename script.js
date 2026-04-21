@@ -1,12 +1,12 @@
 // Ömer Faruk, senin projene özel yapılandırma
 const firebaseConfig = {
-    apiKey: "AIzaSyD0N3NKA1-YWf0BhkleYSzwYEanQCEiy10",
-    authDomain: "sohbet1-4762c.firebaseapp.com",
-    databaseURL: "https://sohbet1-4762c-default-rtdb.firebaseio.com",
-    projectId: "sohbet1-4762c",
-    storageBucket: "sohbet1-4762c.appspot.com",
-    messagingSenderId: "8859854492",
-    appId: "1:8859854492:web:9298fe01d8d2f56ec6af59"
+    apiKey: AIzaSyD0N3NKA1-YWf0BhkleYSzwYEanQCEiy10
+    authDomain: sohbet1-4762c.firebaseapp.com
+    databaseURL: https://sohbet1-4762c-default-rtdb.firebaseio.com
+    projectId: sohbet1-4762c
+    storageBucket: sohbet1-4762c.appspot.com
+    messagingSenderId: 8859854492
+    appId: 1:8859854492:web:9298fe01d8d2f56ec6af59
 };
 
 // Firebase Bağlantısını Başlat
